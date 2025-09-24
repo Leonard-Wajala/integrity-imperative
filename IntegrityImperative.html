@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Integrity Imperative</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #111827;
+            color: #E5E7EB;
+        }
+        .section-header {
+            font-weight: 700;
+            color: #F9FAFB;
+            letter-spacing: -0.025em;
+        }
+        .container {
+            max-width: 800px;
+        }
+        .shadow-glow {
+            box-shadow: 0 0 100px rgba(139, 92, 246, 0.2), 0 0 50px rgba(139, 92, 246, 0.1);
+        }
+        /* Removed @apply rules. Use Tailwind classes directly in HTML. */
+        #values-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+    </style>
+</head>
+<body class="p-4 sm:p-8">
+    <div class="container mx-auto">
+        <header class="text-center py-12 mb-8">
+            <h1 class="text-4xl sm:text-5xl font-bold section-header mb-4 tracking-tight">The Integrity Imperative</h1>
+            <p class="text-lg text-gray-400">A Guiding Beacon for a Purposeful Life</p>
+        </header>
+
+        <!-- The Beacon - Guiding Star Image -->
+        <div class="flex justify-center mb-12">
+            <svg class="w-24 h-24 text-purple-400 animate-pulse shadow-glow" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12 2L15.09 8.5L22 9.27L17 14.04L18.18 21L12 17.77L5.82 21L7 14.04L2 9.27L8.91 8.5L12 2Z"/>
+            </svg>
+        </div>
+
+        <main class="space-y-16">
+            <!-- Deconstructing the Darkness Section -->
+            <section class="bg-gray-800 bg-opacity-70 rounded-3xl p-6 sm:p-10 shadow-xl">
+                <h2 class="text-3xl sm:text-4xl section-header mb-6">Part 1: Deconstructing the Darkness</h2>
+                <p class="text-gray-300 leading-relaxed mb-6">
+                    To build a life of integrity, we must first understand the destructive motifs that seek to unravel it. The narrative of the "forbidden fruit" is the origin of these motifs, and by recognizing them, we can see the manipulative patterns in the world around us.
+                </p>
+
+                <div class="space-y-8">
+                    <div class="bg-gray-700 bg-opacity-50 rounded-2xl p-6 transition duration-300 hover:scale-105 transform hover:bg-gray-600">
+                        <h3 class="text-2xl font-semibold mb-2 text-purple-300">The Motif of Control</h3>
+                        <p class="text-gray-400 leading-relaxed">
+                            The first temptation is to control others and our environment. This agenda preys on insecurity, promising power over others. It manifests as social manipulation, micromanagement, and a fear of genuine collaboration.
+                        </p>
+                    </div>
+
+                    <div class="bg-gray-700 bg-opacity-50 rounded-2xl p-6 transition duration-300 hover:scale-105 transform hover:bg-gray-600">
+                        <h3 class="text-2xl font-semibold mb-2 text-purple-300">The Motif of Disintegration</h3>
+                        <p class="text-gray-400 leading-relaxed">
+                            This motif seeks to destroy moral and social values, promoting self-interest above all else. It is a descent into chaos and fragmentation, where trust and community are replaced by cynicism and isolation.
+                        </p>
+                    </div>
+
+                    <div class="bg-gray-700 bg-opacity-50 rounded-2xl p-6 transition duration-300 hover:scale-105 transform hover:bg-gray-600">
+                        <h3 class="text-2xl font-semibold mb-2 text-purple-300">The Motif of Forbidden Knowledge</h3>
+                        <p class="text-gray-400 leading-relaxed">
+                            This is the allure of an easy, secret truth. It bypasses the hard work of seeking wisdom for the instant, but ultimately destructive, feeling of superiority. It leads to conspiracies and closed-mindedness, rather than genuine understanding.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- The Integrity Imperative Section -->
+            <section class="bg-purple-900 bg-opacity-50 rounded-3xl p-6 sm:p-10 shadow-xl">
+                <h2 class="text-3xl sm:text-4xl section-header mb-6">Part 2: Embracing the Integrity Imperative</h2>
+                <p class="text-purple-200 leading-relaxed mb-6">
+                    For every destructive motif, there is a powerful and constructive counter-agenda. The Integrity Imperative is the active choice to live by these principles, creating a life of purpose, community, and genuine fulfillment.
+                </p>
+
+                <div class="space-y-8">
+                    <div class="bg-purple-800 bg-opacity-50 rounded-2xl p-6 transition duration-300 hover:scale-105 transform hover:bg-purple-700">
+                        <h3 class="text-2xl font-semibold mb-2 text-white">Cultivate Self-Control</h3>
+                        <p class="text-purple-100 leading-relaxed">
+                            The **counter** to the motif of control is the mastery of your own actions. By practicing self-discipline, you build the internal strength to guide your life without needing to manipulate others.
+                        </p>
+                    </div>
+
+                    <div class="bg-purple-800 bg-opacity-50 rounded-2xl p-6 transition duration-300 hover:scale-105 transform hover:bg-purple-700">
+                        <h3 class="text-2xl font-semibold mb-2 text-white">Define Your Values</h3>
+                        <p class="text-purple-100 leading-relaxed mb-4">
+                            The **counter** to the destruction of values is the creation of your own personal code. What are the principles that will guide your life? Type your core values below and see them appear on your list.
+                        </p>
+                        <div class="flex items-center space-x-2">
+                            <input type="text" id="value-input" class="flex-grow p-2 bg-transparent border-b border-gray-600 text-center focus:outline-none focus:border-purple-400 transition duration-300" placeholder="e.g., Honesty, Courage, Compassion">
+                            <button id="add-btn" class="bg-purple-500 text-white px-4 py-2 rounded-xl transition duration-300 hover:bg-purple-600">Add</button>
+                        </div>
+                        <ul id="values-list" class="mt-4"></ul>
+                    </div>
+
+                    <div class="bg-purple-800 bg-opacity-50 rounded-2xl p-6 transition duration-300 hover:scale-105 transform hover:bg-purple-700">
+                        <h3 class="text-2xl font-semibold mb-2 text-white">Embrace Purpose & Community</h3>
+                        <p class="text-purple-100 leading-relaxed">
+                            The **counter** to a "New World Order" is the power of authentic purpose and genuine relationships. Your unique life mission and your connection to others are the ultimate beacons against conformity and isolation.
+                        </p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="text-center mt-12 py-6 text-gray-500 text-sm">
+            <p>&copy; The Integrity Imperative. All rights reserved.</p>
+        </footer>
+    </div>
+    
+    <script>
+        const valueInput = document.getElementById('value-input');
+        const addButton = document.getElementById('add-btn');
+        const valuesList = document.getElementById('values-list');
+
+        addButton.addEventListener('click', () => {
+            addValue();
+        });
+
+        valueInput.addEventListener('keypress', (e) => {
+            if (e.key === 'Enter') {
+                addValue();
+            }
+        });
+
+        function addValue() {
+            const valueText = valueInput.value.trim();
+            if (valueText !== '') {
+                const listItem = document.createElement('li');
+                listItem.className = "flex items-center justify-between bg-gray-700 bg-opacity-50 p-3 rounded-lg my-2";
+                listItem.innerHTML = `
+                    <span class="text-lg font-medium">${valueText}</span>
+                    <button class="text-red-400 hover:text-red-600 transition duration-300 remove-btn">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                            <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM8.707 7.293a1 1 0 00-1.414 1.414L8.586 10l-1.293 1.293a1 1 0 101.414 1.414L10 11.414l1.293 1.293a1 1 0 001.414-1.414L11.414 10l1.293-1.293a1 1 0 00-1.414-1.414L10 8.586 8.707 7.293z" clip-rule="evenodd" />
+                        </svg>
+                    </button>
+                `;
+                valuesList.appendChild(listItem);
+                valueInput.value = '';
+
+                // Add event listener to the new remove button
+                listItem.querySelector('.remove-btn').addEventListener('click', () => {
+                    listItem.remove();
+                });
+            }
+        }
+    </script>
+</body>
+</html>
